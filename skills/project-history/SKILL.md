@@ -25,6 +25,7 @@ kebab-case version of the project name, e.g. `project-history/newsletter-saas.md
 ```markdown
 # [Project Name]
 
+- **Year:** YYYY (or a range, e.g. 2023–2024)
 - **Duration:** Days/Weeks/Months
 - **Status:** Active/Shelved
 - **Gain:** Amount earned (or $0), or can be non-monetary
